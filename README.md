@@ -66,6 +66,13 @@ See [Reproducibility](docs/REPRODUCIBILITY.md) for the analysis tests and the di
 
 ## Citation and license
 
-Use [CITATION.cff](CITATION.cff) to cite the software. Cite the associated paper when using the method or discussing the experiments.
-
-Usage terms are in [LICENSE](LICENSE).
+@article{
+wang2026maximum,
+title={Maximum Likelihood Estimation without Likelihoods: a Variational Smoothed Minimax Approach},
+author={HAO WANG and Hongqiao Wang and Jinglai Li},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2026},
+url={https://openreview.net/forum?id=MylOPsDiZA},
+note={}
+}
